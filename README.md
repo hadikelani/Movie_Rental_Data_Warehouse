@@ -44,17 +44,6 @@ The project uses a Fact Constellation Schema containing:
 - visualizations/: Generated charts.
 - requirements.txt: Required Python libraries.
 
-## How to Run
-
-1. Install MySQL Server and Python.
-2. Create a MySQL database named sakila.
-3. Import source/fileDB.sql into the sakila database.
-4. Install the required Python libraries using `python -m pip install -r requirements.txt`.
-5. Open notebooks/movie_rental_etl.ipynb.
-6. Select the appropriate Python kernel.
-7. Run all notebook cells and enter your MySQL password when requested.
-
-Note: The notebook performs a full reload of the target data warehouse without modifying the source database.
 
 ## Results
 
